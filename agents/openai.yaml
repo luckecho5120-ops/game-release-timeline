@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏发行时间线调研"
+  short_description: "以官方来源核验北京时间节点，整理关键视频、官方自有试玩与发行时间线"
+  default_prompt: "使用 $game-release-timeline 按我的标准调研这款游戏的发行营销时间线，核实北京时间、官方物料及实际试玩，并沿用明末格式交付。"
